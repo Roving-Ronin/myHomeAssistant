@@ -80,6 +80,13 @@ text_sensor:
         sorting_group_id: group_network_info
         sorting_weight: 3
 
+   # Creates sensor for tracking the WiFi channel
+#    channel:
+#      name: 'WiFi Channel'
+#      web_server:
+#        sorting_group_id: group_network_info
+#        sorting_weight: 4
+        
 ##########################################################################
 #
 # Sensors - WiFi Specific
