@@ -137,6 +137,7 @@ esphome:
     - id: garage_lights
       name: "Garage"
       area_id: carparking_area
+      relation: child
     - id: workbench_lights
       name: "Workbench"
       area_id: workbench_area
